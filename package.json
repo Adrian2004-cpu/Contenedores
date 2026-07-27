@@ -1,0 +1,13 @@
+{
+  "name": "api-libros",
+  "version": "1.0.0",
+  "description": "API RESTful para gestión de libros con Express",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2"
+  },
+  "license": "MIT"
+}
